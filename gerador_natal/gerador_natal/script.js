@@ -7,7 +7,7 @@ const EMAILJS_SERVICE_ID = "service_eegaehm";
 const EMAILJS_TEMPLATE_ID = "template_xpvwd34";
 
 // Imagem de Natal hospedada no GitHub (precisa ser um link público e absoluto)
-const IMAGEM_NATAL = "https://raw.githubusercontent.com/ryazbek/assinatura.de.natal-email/main/logo_boas_festas_2027.png";
+const IMAGEM_NATAL = "https://ryazbek.github.io/assinatura.de.natal-email/gerador_natal/logo_natal_2027.png";
 const DOMINIO = "@ryazbek.com.br";
 
 function escapeHtml(texto) {
@@ -51,25 +51,24 @@ function montarAssinatura(d) {
 <table class="MsoNormalTable" style="width: 649px; border-collapse: collapse; border-spacing: 0px;" border="0" width="649" cellspacing="0" cellpadding="0">
 <tbody>
 <tr>
-<td style="width: 347px; padding: 0cm 5pt;" valign="top">
-<table class="MsoNormalTable" style="width: 323px; margin-left: 0.15pt;" border="0" cellspacing="0" cellpadding="0">
+<td style="width: 347px; padding: 0cm 5pt;" valign="middle">
+<table class="MsoNormalTable" style="width: 333px;" border="0" cellspacing="0" cellpadding="0">
 <tbody>
 <tr>
-<td style="width: 0px; padding: 0cm 5.4pt 0cm 0cm;" valign="top">&nbsp;</td>
-<td style="width: 307px; border-right: 2.25pt solid rgb(174, 170, 170); padding: 0cm 5.4pt;" valign="top">
-<p class="MsoNormal" style="margin: 0 0 0 -7.45pt; line-height: 105%;"><img src="${IMAGEM_NATAL}" width="317" height="104" alt="R. Yazbek: Boas Festas e um Feliz 2027!" style="display: block; border: 0;"></p>
+<td style="width: 317px; border-right: 2.25pt solid rgb(174, 170, 170); padding: 0cm 10pt 0cm 0cm;" valign="middle">
+<img src="${IMAGEM_NATAL}" width="317" height="104" alt="R. Yazbek" style="display: block; border: 0;">
 </td>
 </tr>
 </tbody>
 </table>
 </td>
-<td style="width: 271px; padding: 0cm 5pt;" valign="top">
-<p style="margin: 0;"><strong><span style="font-family: arial, helvetica, sans-serif;"><br>${nome}</span></strong><br><span style="font-family: arial, helvetica, sans-serif; font-size: 10pt;">${cargo}</span><br><span style="${cinza}"><a style="color: #9f9f9f;" href="mailto:${email}">${email}</a> - <a style="color: #9f9f9f;" href="http://www.ryazbek.com.br/">www.ryazbek.com.br</a><br>Telefone: ${tel}</span><br><span style="${cinza}">Endere&ccedil;o: ${endereco}</span></p>
+<td style="width: 271px; padding: 0cm 5pt;" valign="middle">
+<p style="margin: 0;"><strong><span style="font-family: arial, helvetica, sans-serif;">${nome}</span></strong><br><span style="font-family: arial, helvetica, sans-serif; font-size: 10pt;">${cargo}</span><br><span style="${cinza}"><a style="color: #9f9f9f;" href="mailto:${email}">${email}</a> - <a style="color: #9f9f9f;" href="http://www.ryazbek.com.br/">www.ryazbek.com.br</a><br>Telefone: ${tel}</span><br><span style="${cinza}">Endere&ccedil;o: ${endereco}</span></p>
 </td>
 </tr>
 <tr>
-<td colspan="2" style="padding: 8pt 5pt 0 5pt; text-align: center;" align="center">
-<p style="margin: 0; font-family: arial, helvetica, sans-serif; font-size: 9pt; color: #555555;">Encerraremos nossas atividades em <strong>18/12/2026</strong>, retornando normalmente no dia <strong>04/01/2027</strong>.</p>
+<td colspan="2" style="padding: 20pt 5pt 0 5pt; text-align: center;" align="center">
+<p style="margin: 0; font-family: arial, helvetica, sans-serif; font-size: 9pt; color: #555555;">Encerraremos as atividades no Escrit&oacute;rio em <strong>18/12/2026</strong>, retornando normalmente dia <strong>04/01/2027</strong>.</p>
 <p style="margin: 2pt 0 0 0; font-family: georgia, 'times new roman', serif; font-size: 10pt; font-style: italic; color: #1e6e37;">Desejamos um Feliz Natal e Pr&oacute;spero Ano Novo.</p>
 </td>
 </tr>
