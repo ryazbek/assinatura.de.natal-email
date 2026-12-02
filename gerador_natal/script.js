@@ -4,7 +4,7 @@
 // template-emailjs-natal.html e coloque o ID dele aqui.
 const EMAILJS_PUBLIC_KEY = "cSoci5LgPAuAK5gcg";
 const EMAILJS_SERVICE_ID = "service_eegaehm";
-const EMAILJS_TEMPLATE_ID = "COLOQUE_AQUI_O_ID_DO_TEMPLATE_DE_NATAL";
+const EMAILJS_TEMPLATE_ID = "template_xpvwd34";
 
 // Imagem de Natal hospedada no GitHub (precisa ser um link público e absoluto)
 const IMAGEM_NATAL = "https://raw.githubusercontent.com/ryazbek/assinatura.de.natal-email/main/logo_boas_festas_2027.png";
