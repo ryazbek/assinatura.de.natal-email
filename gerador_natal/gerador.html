@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assinatura de Natal R. Yazbek</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.14.5/dist/sweetalert2.all.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="logo_boas_festas_2027.png" alt="R. Yazbek: Boas Festas e um Feliz 2027!">
+            <h1>Gerador de Assinatura de Natal</h1>
+            <p class="subtitle">Preencha seus dados, confira a prévia e receba a assinatura no seu e-mail.</p>
+        </header>
+        <main class="main-content">
+            <div class="form-container">
+                <form id="signatureForm" novalidate>
+                    <div class="input-group">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" placeholder="Seu nome completo" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="cargo">Cargo:</label>
+                        <input type="text" id="cargo" placeholder="Seu cargo" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="email">E-mail:</label>
+                        <div class="email-group">
+                            <input type="text" id="email" placeholder="Sua conta" required>
+                            <span>@ryazbek.com.br</span>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label for="telefone">Telefone:</label>
+                        <input type="tel" id="telefone" placeholder="Seu telefone" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="celular">Celular (opcional):</label>
+                        <input type="tel" id="celular" placeholder="Seu celular">
+                    </div>
+                    <div class="input-group">
+                        <label for="endereco">Endereço:</label>
+                        <input type="text" id="endereco" placeholder="Endereço da obra ou escritório" required>
+                    </div>
+                    <div class="actions">
+                        <button type="submit" id="sendButton">Enviar para meu e-mail</button>
+                        <button type="button" id="copyButton" class="secondary">Copiar assinatura</button>
+                    </div>
+                    <p class="clear-form"><a href="#" id="clearForm">Limpar dados preenchidos</a></p>
+                </form>
+            </div>
+            <div class="preview-container">
+                <h2>Prévia</h2>
+                <div class="signature-preview" id="signature"></div>
+                <p class="hint">É assim que a assinatura vai aparecer no Outlook.</p>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
