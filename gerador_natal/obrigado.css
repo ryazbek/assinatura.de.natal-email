@@ -81,3 +81,11 @@ p {
 #howToContainer ol li {
     margin-bottom: 10px;
 }
+
+#howToContainer .tip {
+    font-size: 0.9em;
+    color: #555;
+    border-left: 3px solid #1e6e37;
+    padding-left: 10px;
+    margin: 12px 0 0;
+}
